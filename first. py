@@ -1,0 +1,5 @@
+x = 50
+x > (0):
+print(x)
+x= x-5
+print("first python work")
